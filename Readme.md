@@ -35,7 +35,7 @@ The dashboard helps businesses analyze sales performance, customer behavior, reg
 
 ## 📂 Dataset
 
-Superstore Sales Dataset
+Retail Sales Dataset
 
 ---
 
@@ -52,7 +52,7 @@ Superstore Sales Dataset
 
 ## 📷 Dashboard Preview
 
-(Add dashboard screenshot here)
+(<img width="1366" height="768" alt="Dashboard" src="https://github.com/user-attachments/assets/239a7835-7390-4617-b300-a11f5b51f6a7" />)
 
 ---
 
